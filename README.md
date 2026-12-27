@@ -31,6 +31,7 @@ Specialized in building scalable infrastructure using:
 - **GitHub Actions** on the Marketplace, with tests and releases:
   - [**Runner Cost Report**](https://github.com/spidero/runner-cost-report) – what GitHub Actions costs you, what the self-hosted runner fee would add, and where to save
   - [**Profile Stats Cards**](https://github.com/spidero/github-stats-card) – self-hosted [action](https://github.com/marketplace/actions/profile-stats-cards) that generates the cards below; zero dependencies
+- [**year-diff**](https://github.com/spidero/year-diff) – your year on GitHub as a diff against the year before; type a login on the [website](https://spidero.github.io/year-diff/) or see [my 2026](https://spidero.github.io/year-diff/en/spidero/2026)
 - [**OBDruid**](https://github.com/spidero/obdruid) – open-source OBD-II workshop tool in Python: live data, trouble codes, vehicle health check; CLI, web UI and desktop app, released packages for Windows and Linux
 - [**php-virt-manager**](https://github.com/spidero/php-virt-manager) – web panel for libvirt/KVM: VM management, live charts, snapshots, noVNC console, cloud-init images, roles, REST API
 - [**ssl-audit**](https://github.com/spidero/ssl-audit) – self-hosted HTTPS/TLS audit similar to SSL Labs: TLS versions, certificates, HSTS, OCSP stapling, ALPN, CAA
