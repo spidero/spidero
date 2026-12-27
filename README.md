@@ -35,6 +35,7 @@ Specialized in building scalable infrastructure using:
 - [**php-virt-manager**](https://github.com/spidero/php-virt-manager) – web panel for libvirt/KVM: VM management, live charts, snapshots, noVNC console, cloud-init images, roles, REST API
 - [**ssl-audit**](https://github.com/spidero/ssl-audit) – self-hosted HTTPS/TLS audit similar to SSL Labs: TLS versions, certificates, HSTS, OCSP stapling, ALPN, CAA
 - [**docker**](https://github.com/spidero/docker) – Dockerfile and Compose examples, from hello world to HA PostgreSQL (Patroni) and RabbitMQ clusters
+- [**batbench**](https://github.com/spidero/batbench) *(alpha)* – laptop battery tester for the Linux terminal: real capacity under a repeatable or constant-power load, internal resistance, and whether the battery's own gauge can be trusted; one Python file, no dependencies
 - KDE Plasma widgets: [Kubernetes clusters](https://github.com/spidero/k8s-plasmoid), [KVM machines](https://github.com/spidero/kvm-plasmoid), [any script in the panel](https://github.com/spidero/scriptbar-plasmoid)
 
 **CV:** [skwarna.eu](https://skwarna.eu) – or run it as a container: [spidero/cv](https://github.com/spidero/cv)
