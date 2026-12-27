@@ -25,11 +25,17 @@ Specialized in building scalable infrastructure using:
 
 ## Projects
 
+- [**Jantar**](https://github.com/spidero/jantar) – a light, modern desktop for Linux on Wayland, written in Rust: about 80 MB for the whole session, zero CPU at rest, quick on old laptops and small ARM boards; [website](https://spidero.github.io/jantar/), live USB image, CI and releases
+  - [jantar-plugins](https://github.com/spidero/jantar-plugins) – signed catalog of Lua plugins
+  - [jantar-wallpapers](https://github.com/spidero/jantar-wallpapers) – wallpaper sets for Jantar
+- **GitHub Actions** on the Marketplace, with tests and releases:
+  - [**Runner Cost Report**](https://github.com/spidero/runner-cost-report) – what GitHub Actions costs you, what the self-hosted runner fee would add, and where to save
+  - [**Profile Stats Cards**](https://github.com/spidero/github-stats-card) – self-hosted [action](https://github.com/marketplace/actions/profile-stats-cards) that generates the cards below; zero dependencies
 - [**OBDruid**](https://github.com/spidero/obdruid) – open-source OBD-II workshop tool in Python: live data, trouble codes, vehicle health check; CLI, web UI and desktop app, released packages for Windows and Linux
 - [**php-virt-manager**](https://github.com/spidero/php-virt-manager) – web panel for libvirt/KVM: VM management, live charts, snapshots, noVNC console, cloud-init images, roles, REST API
-- [**Profile Stats Cards**](https://github.com/spidero/github-stats-card) – self-hosted GitHub Action on the [Marketplace](https://github.com/marketplace/actions/profile-stats-cards) that generates the cards below; tests, releases, zero dependencies
 - [**ssl-audit**](https://github.com/spidero/ssl-audit) – self-hosted HTTPS/TLS audit similar to SSL Labs: TLS versions, certificates, HSTS, OCSP stapling, ALPN, CAA
 - [**docker**](https://github.com/spidero/docker) – Dockerfile and Compose examples, from hello world to HA PostgreSQL (Patroni) and RabbitMQ clusters
+- KDE Plasma widgets: [Kubernetes clusters](https://github.com/spidero/k8s-plasmoid), [KVM machines](https://github.com/spidero/kvm-plasmoid), [any script in the panel](https://github.com/spidero/scriptbar-plasmoid)
 
 **CV:** [skwarna.eu](https://skwarna.eu) – or run it as a container: [spidero/cv](https://github.com/spidero/cv)
 
